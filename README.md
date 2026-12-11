@@ -1,4 +1,5 @@
-<img width="400" height="400" alt="Chibi Spectral Wraith in Purple Shadow" src="https://github.com/user-attachments/assets/661a764c-ef50-49eb-aad7-60d1290046d3" />
+<img width="300" height="240" alt="Wounded Spectre in the Ruined Battlefield" src="https://github.com/user-attachments/assets/b9237351-d43d-4b8a-b5b2-4099ce53403e" />
+
 
 # Spectre
 
